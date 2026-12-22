@@ -50,7 +50,7 @@
   "dependencies": {
     "base58-universal": "^2.0.0",
     "blakejs": "^1.1.1",
-    "cbor-web": "^10.0.3"
+    "cbor-web": "^11.0.1"
   },
   "peerDependencies": {
     "blakejs": "^1.1.1"
